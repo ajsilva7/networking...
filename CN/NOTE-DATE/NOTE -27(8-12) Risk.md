@@ -1,0 +1,28 @@
+
+## Risk management 
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208215859.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208220007.png)
+
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208220758.png)
+
+- DMARK example 
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208220927.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208222138.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208222205.png)
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208222346.png)
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208222521.png)
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261208222808.png)
+

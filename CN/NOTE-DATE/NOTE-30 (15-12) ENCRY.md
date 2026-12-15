@@ -2,3 +2,29 @@
 ## ENCRYPTION  
 
 ![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261215182129.png)
+
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261215204228.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261215204346.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261215204420.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261215204536.png)
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261215204650.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261215204711.png)
+
+
+- this website 
+- base64 guru
+\
+
+
+

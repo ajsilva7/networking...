@@ -1,0 +1,41 @@
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218160401.png)
+
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218162838.png)
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218163131.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218163707.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218163941.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218164209.png)
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218164420.png)
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218164701.png)
+
+
+### VPN SERVICE FOR ME
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218165019.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218171415.png)
+
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218172502.png)
+
+
+![](../TRASH/ATTACH/IMAGES/Pasted%20image%2020261218190639.png)
+
+cmd in linux
+- openvpn vpn.ovpn
+- ssh ubuntu@--------ip 
